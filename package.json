@@ -1,0 +1,21 @@
+{
+  "name": "project-plan-app",
+  "version": "1.0.0",
+  "description": "Collaborative IT Project Plan — real-time global team updates",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "nedb-promises": "^6.2.1",
+    "ws": "^8.16.0"
+  }
+}
